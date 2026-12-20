@@ -1,117 +1,69 @@
 {
-  "lastUpdated": "2026년 12월 19일 10:54 KST",
+  "lastUpdated": "2026년 12월 20일 10:40 KST",
   "news": {
     "investing": [
       {
-        "title": "[엄브렐라] 지투지바이오, 기술이전 호재에 15% 급등…\"선급금 규모·CB 풋옵션 따져봐야\"",
-        "link": "https://kr.investing.com/news/stock-market-news/article-2214943",
-        "pubDate": "2026-12-19 00:40:11",
-        "summary": "[엄브렐라] 지투지바이오, 기술이전 호재에 15% 급등…\"선급금 규모·CB 풋옵션 따져봐야\""
+        "title": "일본, 옵션시장 활성화 추진…개별주식 옵션 거래량 두 배 가까이 증가",
+        "link": "https://kr.investing.com/news/stock-market-news/article-2215162",
+        "pubDate": "2026-12-20 00:56:30",
+        "summary": "일본, 옵션시장 활성화 추진…개별주식 옵션 거래량 두 배 가까이 증가"
       },
       {
-        "title": "美 의회예산국 보고서에 민주당 공세까지...트럼프급 전함 사업 ’좌초 위기’",
-        "link": "https://kr.investing.com/news/stock-market-news/article-2214899",
-        "pubDate": "2026-12-19 00:40:10",
-        "summary": "美 의회예산국 보고서에 민주당 공세까지...트럼프급 전함 사업 ’좌초 위기’"
+        "title": "기술주 악재의 폭풍은 끝나지 않았다…Yorkville이 여전히 AI에 베팅하는 이유",
+        "link": "https://kr.investing.com/news/stock-market-news/article-2215159",
+        "pubDate": "2026-12-19 23:55:00",
+        "summary": "기술주 악재의 폭풍은 끝나지 않았다…Yorkville이 여전히 AI에 베팅하는 이유"
       },
       {
-        "title": "BNK금융, ’부산·경남 통합’ 격랑 속 김태한 경남은행장 1년 연임…BNK시스템에 배진호",
-        "link": "https://kr.investing.com/news/stock-market-news/article-2214945",
-        "pubDate": "2026-12-19 00:14:48",
-        "summary": "BNK금융, ’부산·경남 통합’ 격랑 속 김태한 경남은행장 1년 연임…BNK시스템에 배진호"
+        "title": "Airbus 주가, 연말 인도량보다 2027년이 중요한 이유",
+        "link": "https://kr.investing.com/news/stock-market-news/article-2215144",
+        "pubDate": "2026-12-19 22:40:32",
+        "summary": "Airbus 주가, 연말 인도량보다 2027년이 중요한 이유"
       },
       {
-        "title": "과로 막자니 소득 줄고…새벽배송 ’야간근무 제한’ 딜레마",
-        "link": "https://kr.investing.com/news/stock-market-news/article-2214944",
-        "pubDate": "2026-12-19 00:14:42",
-        "summary": "과로 막자니 소득 줄고…새벽배송 ’야간근무 제한’ 딜레마"
+        "title": "[삼성 DS노조 해부] ③ 장인 수의계약 감사 요구에 \"광주 가셔라\" 축출…집행부의 도덕적 해이",
+        "link": "https://kr.investing.com/news/stock-market-news/article-2215140",
+        "pubDate": "2026-12-19 22:31:42",
+        "summary": "[삼성 DS노조 해부] ③ 장인 수의계약 감사 요구에 \"광주 가셔라\" 축출…집행부의 도덕적 해이"
       },
       {
-        "title": "SEC, 수십 년 된 주식 거래 규정 폐지…미국 시장 구조에 큰 변화",
-        "link": "https://kr.investing.com/news/stock-market-news/article-2214937",
-        "pubDate": "2026-12-18 23:58:22",
-        "summary": "SEC, 수십 년 된 주식 거래 규정 폐지…미국 시장 구조에 큰 변화"
+        "title": "[국제유가] 브렌트 90달러 돌파…지정학 위기 vs 공급과잉 우려 ’줄다리기’",
+        "link": "https://kr.investing.com/news/stock-market-news/article-2215125",
+        "pubDate": "2026-12-19 21:00:38",
+        "summary": "[국제유가] 브렌트 90달러 돌파…지정학 위기 vs 공급과잉 우려 ’줄다리기’"
       },
       {
-        "title": "한화 ’초저궤도 위성군·우주 AI’ 공개…SAR 64기·EO 4기로 지구 정밀관측",
-        "link": "https://kr.investing.com/news/stock-market-news/article-2214926",
-        "pubDate": "2026-12-18 23:44:32",
-        "summary": "한화 ’초저궤도 위성군·우주 AI’ 공개…SAR 64기·EO 4기로 지구 정밀관측"
+        "title": "Vietjet, 첫 A330neo 포함 신규 항공기 14대 2주 내 인도",
+        "link": "https://kr.investing.com/news/stock-market-news/article-93CH-2215122",
+        "pubDate": "2026-12-19 19:47:29",
+        "summary": "Vietjet, 첫 A330neo 포함 신규 항공기 14대 2주 내 인도"
       },
       {
-        "title": "AI가 삼킨 홈쇼핑…쇼호스트도 셰프도 ’가상 인물’",
-        "link": "https://kr.investing.com/news/stock-market-news/article-2214900",
-        "pubDate": "2026-12-18 23:14:13",
-        "summary": "AI가 삼킨 홈쇼핑…쇼호스트도 셰프도 ’가상 인물’"
+        "title": "이라크, 유가 연동 셰브론·엑슨모빌 유전 개발 예비 합의 승인 - 보도",
+        "link": "https://kr.investing.com/news/stock-market-news/article-2215110",
+        "pubDate": "2026-12-19 16:02:42",
+        "summary": "이라크, 유가 연동 셰브론·엑슨모빌 유전 개발 예비 합의 승인 - 보도"
       },
       {
-        "title": "입주민 ’안전권’ vs 라이더 ’노동권’…접점 못 찾는 ’아파트 배달’ 갈등",
-        "link": "https://kr.investing.com/news/stock-market-news/article-2214882",
-        "pubDate": "2026-12-18 22:43:56",
-        "summary": "입주민 ’안전권’ vs 라이더 ’노동권’…접점 못 찾는 ’아파트 배달’ 갈등"
+        "title": "프랑스 고위험 산업시설 Safran 공장서 화재",
+        "link": "https://kr.investing.com/news/stock-market-news/article-2215099",
+        "pubDate": "2026-12-19 14:54:00",
+        "summary": "프랑스 고위험 산업시설 Safran 공장서 화재"
       },
       {
-        "title": "[삼성 DS노조 해부] ② DX 밀어내고 ’반도체 전용 노조’로…7갈래 분열 속 ’단독교섭’ 독주",
-        "link": "https://kr.investing.com/news/stock-market-news/article-2214884",
-        "pubDate": "2026-12-18 22:43:50",
-        "summary": "[삼성 DS노조 해부] ② DX 밀어내고 ’반도체 전용 노조’로…7갈래 분열 속 ’단독교섭’ 독주"
+        "title": "Bouygues·Free·오랑쥬, SFR 인수 계약…기업가치 €203억 5000만",
+        "link": "https://kr.investing.com/news/stock-market-news/article-2215085",
+        "pubDate": "2026-12-19 11:39:33",
+        "summary": "Bouygues·Free·오랑쥬, SFR 인수 계약…기업가치 €203억 5000만"
       },
       {
-        "title": "[우유 생존 전쟁] ①무너진 관세 장벽…’반값 외산’ 공습",
-        "link": "https://kr.investing.com/news/stock-market-news/article-2214883",
-        "pubDate": "2026-12-18 22:43:29",
-        "summary": "[우유 생존 전쟁] ①무너진 관세 장벽…’반값 외산’ 공습"
+        "title": "Hansa Biopharma, Idefirix EU 정식 승인 신청서 EMA 검증 통과",
+        "link": "https://kr.investing.com/news/stock-market-news/article-93CH-2215084",
+        "pubDate": "2026-12-19 11:21:45",
+        "summary": "Hansa Biopharma, Idefirix EU 정식 승인 신청서 EMA 검증 통과"
       }
     ],
     "cnbc": [
-      {
-        "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-        "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
-        "pubDate": "Fri, 18 Dec 2026 22:13:40 GMT",
-        "summary": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut."
-      },
-      {
-        "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
-        "link": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
-        "pubDate": "Fri, 18 Dec 2026 15:15:23 GMT",
-        "summary": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry"
-      },
-      {
-        "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-        "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-        "pubDate": "Fri, 18 Dec 2026 23:35:23 GMT",
-        "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing."
-      },
-      {
-        "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-        "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-        "pubDate": "Fri, 18 Dec 2026 22:43:03 GMT",
-        "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well."
-      },
-      {
-        "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-        "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
-        "pubDate": "Fri, 18 Dec 2026 21:38:05 GMT",
-        "summary": "The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China."
-      },
-      {
-        "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-        "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-        "pubDate": "Fri, 18 Dec 2026 17:11:02 GMT",
-        "summary": "The central bank's famous \"dot plot\" faces an uncertain future."
-      },
-      {
-        "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
-        "link": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
-        "pubDate": "Fri, 18 Dec 2026 19:58:58 GMT",
-        "summary": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems."
-      },
-      {
-        "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
-        "link": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
-        "pubDate": "Fri, 18 Dec 2026 19:25:48 GMT",
-        "summary": "Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year."
-      },
       {
         "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
         "link": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
@@ -119,10 +71,58 @@
         "summary": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?"
       },
       {
+        "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
+        "link": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
+        "pubDate": "Sat, 19 Dec 2026 14:30:01 GMT",
+        "summary": "Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others."
+      },
+      {
+        "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
+        "link": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html",
+        "pubDate": "Sat, 19 Dec 2026 13:00:01 GMT",
+        "summary": "A recent CNBC survey shows policy gaps between voters who identify with the Democratic Socialists of America and other Democrats."
+      },
+      {
+        "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
+        "link": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
+        "pubDate": "Sat, 19 Dec 2026 12:00:01 GMT",
+        "summary": "Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine."
+      },
+      {
+        "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+        "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+        "pubDate": "Fri, 18 Dec 2026 22:13:40 GMT",
+        "summary": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut."
+      },
+      {
+        "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+        "link": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
+        "pubDate": "Sat, 19 Dec 2026 06:00:01 GMT",
+        "summary": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors."
+      },
+      {
+        "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+        "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+        "pubDate": "Sat, 19 Dec 2026 04:28:46 GMT",
+        "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing."
+      },
+      {
+        "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+        "link": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+        "pubDate": "Sat, 19 Dec 2026 14:59:19 GMT",
+        "summary": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform."
+      },
+      {
         "title": "Airlines bet on the rich like never before to fuel profits for years to come",
         "link": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
         "pubDate": "Fri, 18 Dec 2026 15:21:21 GMT",
         "summary": "Airlines including United and Delta say premium travel is the key to steady profits in the future."
+      },
+      {
+        "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
+        "link": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
+        "pubDate": "Fri, 18 Dec 2026 15:15:23 GMT",
+        "summary": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry"
       }
     ],
     "yahoo": []
