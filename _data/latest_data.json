@@ -1,74 +1,86 @@
 {
-  "lastUpdated": "2026년 12월 26일 11:45 KST",
+  "lastUpdated": "2026년 12월 27일 11:15 KST",
   "news": {
     "investing": [
       {
-        "title": "종무식 건너뛴 재계, 새해 화두는 ’AI 수익화’",
-        "link": "https://kr.investing.com/news/stock-market-news/article-2219099",
-        "pubDate": "2026-12-25 23:17:12",
-        "summary": "종무식 건너뛴 재계, 새해 화두는 ’AI 수익화’"
+        "title": "SK하이닉스, 차세대 HBM4E 칩 양산 시작",
+        "link": "https://kr.investing.com/news/stock-market-news/article-2219170",
+        "pubDate": "2026-12-27 00:25:33",
+        "summary": "SK하이닉스, 차세대 HBM4E 칩 양산 시작"
       },
       {
-        "title": "삼성전기·SKC·LG이노텍 2028년 양산 정조준…TSMC·일본 장벽 넘는다",
-        "link": "https://kr.investing.com/news/stock-market-news/article-2219089",
-        "pubDate": "2026-12-25 22:45:49",
-        "summary": "삼성전기·SKC·LG이노텍 2028년 양산 정조준…TSMC·일본 장벽 넘는다"
+        "title": "미국 수출 통제 ’5번째 도미노’…대만 대형 ODM 독주·중국 AI 고립 심화",
+        "link": "https://kr.investing.com/news/stock-market-news/article-2219168",
+        "pubDate": "2026-12-27 00:05:52",
+        "summary": "미국 수출 통제 ’5번째 도미노’…대만 대형 ODM 독주·중국 AI 고립 심화"
       },
       {
-        "title": "위기마다 M&A 승부수로 판 뒤집은 한화, 방산·태양광 세계 정상 우뚝",
-        "link": "https://kr.investing.com/news/stock-market-news/article-2219087",
-        "pubDate": "2026-12-25 22:45:42",
-        "summary": "위기마다 M&A 승부수로 판 뒤집은 한화, 방산·태양광 세계 정상 우뚝"
+        "title": "[분석] 스마트폰 매출 최고치의 이면…메모리발 가격 인상이 키웠다",
+        "link": "https://kr.investing.com/news/stock-market-news/article-2219167",
+        "pubDate": "2026-12-26 23:35:30",
+        "summary": "[분석] 스마트폰 매출 최고치의 이면…메모리발 가격 인상이 키웠다"
       },
       {
-        "title": "미국 AI 빚, 1.1조 달러…순환금융·SPV 이면에 커지는 삼전닉스 리스크",
-        "link": "https://kr.investing.com/news/stock-market-news/article-2219090",
-        "pubDate": "2026-12-25 22:45:39",
-        "summary": "미국 AI 빚, 1.1조 달러…순환금융·SPV 이면에 커지는 삼전닉스 리스크"
+        "title": "삼성·LG, 데이터센터 냉각부터 제조 AX까지 ’AI 인프라 총력전’",
+        "link": "https://kr.investing.com/news/stock-market-news/article-2219164",
+        "pubDate": "2026-12-26 23:05:23",
+        "summary": "삼성·LG, 데이터센터 냉각부터 제조 AX까지 ’AI 인프라 총력전’"
       },
       {
-        "title": "[정대진의 촉] 역대급 실적 뒤에 숨은 환경·에너지…K-반도체, 그늘도 봐야",
-        "link": "https://kr.investing.com/news/stock-market-news/article-2219091",
-        "pubDate": "2026-12-25 22:45:38",
-        "summary": "[정대진의 촉] 역대급 실적 뒤에 숨은 환경·에너지…K-반도체, 그늘도 봐야"
+        "title": "[삼성 DS노조 해부] ⑨ 거대노조 감시 누가?…외부감사·민주적 견제·공정대표의무 ’개혁 시급’",
+        "link": "https://kr.investing.com/news/stock-market-news/article-2219165",
+        "pubDate": "2026-12-26 23:05:04",
+        "summary": "[삼성 DS노조 해부] ⑨ 거대노조 감시 누가?…외부감사·민주적 견제·공정대표의무 ’개혁 시급’"
       },
       {
-        "title": "연구실 나선 로봇, 방폐장 가다…현대차·기아 모베드 ’첫 임무’",
-        "link": "https://kr.investing.com/news/stock-market-news/article-2219095",
-        "pubDate": "2026-12-25 22:45:32",
-        "summary": "연구실 나선 로봇, 방폐장 가다…현대차·기아 모베드 ’첫 임무’"
+        "title": "[기자수첩] 전화비만 나가는 KFC코리아의 ’빈껍데기’ 콜센터",
+        "link": "https://kr.investing.com/news/stock-market-news/article-2219158",
+        "pubDate": "2026-12-26 22:03:47",
+        "summary": "[기자수첩] 전화비만 나가는 KFC코리아의 ’빈껍데기’ 콜센터"
       },
       {
-        "title": "[리더십] 김동춘 LG화학 사장, ’전사 사령탑’ 본격화…스페셜티 속도전",
-        "link": "https://kr.investing.com/news/stock-market-news/article-2219096",
-        "pubDate": "2026-12-25 22:45:32",
-        "summary": "[리더십] 김동춘 LG화학 사장, ’전사 사령탑’ 본격화…스페셜티 속도전"
+        "title": "[양띠 리더들] 오너의 구상을 현실로…K제약바이오 ’67년생 CEO 군단’",
+        "link": "https://kr.investing.com/news/stock-market-news/article-2219152",
+        "pubDate": "2026-12-26 21:33:21",
+        "summary": "[양띠 리더들] 오너의 구상을 현실로…K제약바이오 ’67년생 CEO 군단’"
       },
       {
-        "title": "EU 하이브리드차 ’하드 쿼터’ 막 올랐다…현대차·기아, HEV·현지화 승부수",
-        "link": "https://kr.investing.com/news/stock-market-news/article-2219092",
-        "pubDate": "2026-12-25 22:45:31",
-        "summary": "EU 하이브리드차 ’하드 쿼터’ 막 올랐다…현대차·기아, HEV·현지화 승부수"
+        "title": "[사라진 연말 대목] ③쿠폰보다 월급봉투가 닫힌 지갑 연다",
+        "link": "https://kr.investing.com/news/stock-market-news/article-2219153",
+        "pubDate": "2026-12-26 21:32:37",
+        "summary": "[사라진 연말 대목] ③쿠폰보다 월급봉투가 닫힌 지갑 연다"
       },
       {
-        "title": "[JP모건 헬스케어] K바이오, 샌프란시스코 총집결…기업별 핵심 전략 주목",
-        "link": "https://kr.investing.com/news/stock-market-news/article-2219094",
-        "pubDate": "2026-12-25 22:45:30",
-        "summary": "[JP모건 헬스케어] K바이오, 샌프란시스코 총집결…기업별 핵심 전략 주목"
+        "title": "캐나다 Rogers Communications, 일부 인터넷·TV 고객 정보 유출",
+        "link": "https://kr.investing.com/news/stock-market-news/article-2219147",
+        "pubDate": "2026-12-26 18:53:05",
+        "summary": "캐나다 Rogers Communications, 일부 인터넷·TV 고객 정보 유출"
       },
       {
-        "title": "쿠팡 제재, 미 무역법 301조 빌미 준다…디지털플랫폼 규제 통상 ’역풍 경고’",
-        "link": "https://kr.investing.com/news/stock-market-news/article-2219088",
-        "pubDate": "2026-12-25 22:45:30",
-        "summary": "쿠팡 제재, 미 무역법 301조 빌미 준다…디지털플랫폼 규제 통상 ’역풍 경고’"
+        "title": "르노, 인버터 결함으로 Alpine A390 운행 중단 촉구",
+        "link": "https://kr.investing.com/news/stock-market-news/article-2219141",
+        "pubDate": "2026-12-26 15:46:22",
+        "summary": "르노, 인버터 결함으로 Alpine A390 운행 중단 촉구"
       }
     ],
     "cnbc": [
       {
-        "title": "AI is accelerating cyberattacks. The playbook looks familiar",
-        "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
-        "pubDate": "Fri, 25 Dec 2026 12:00:01 GMT",
-        "summary": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics."
+        "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+        "link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+        "pubDate": "Sat, 26 Dec 2026 06:00:01 GMT",
+        "summary": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand"
+      },
+      {
+        "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+        "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+        "pubDate": "Sat, 26 Dec 2026 21:04:40 GMT",
+        "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options."
+      },
+      {
+        "title": "Buffett's children remain in control at Berkshire... for now",
+        "link": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+        "pubDate": "Sat, 26 Dec 2026 13:52:10 GMT",
+        "summary": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power."
       },
       {
         "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
@@ -77,22 +89,16 @@
         "summary": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions."
       },
       {
-        "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-        "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-        "pubDate": "Thu, 24 Dec 2026 16:34:28 GMT",
-        "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks."
-      },
-      {
         "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
         "link": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
         "pubDate": "Thu, 24 Dec 2026 14:18:35 GMT",
         "summary": "12 anonymous media and sports executives each make one bold industry prediction for the new year."
       },
       {
-        "title": "Business is booming in the year-round Christmas town",
-        "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
-        "pubDate": "Thu, 24 Dec 2026 22:35:24 GMT",
-        "summary": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination."
+        "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
+        "link": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+        "pubDate": "Fri, 25 Dec 2026 01:00:01 GMT",
+        "summary": "Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say."
       },
       {
         "title": "States launch home energy rebates after hiatus — some consumers can get $14,000 or more",
@@ -101,10 +107,10 @@
         "summary": "The Energy Department has approved home energy rebate programs for many states since July, after a delay when the Trump administration took office."
       },
       {
-        "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-        "link": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
-        "pubDate": "Thu, 24 Dec 2026 13:43:10 GMT",
-        "summary": "Bitmine is down about 51% this year, while ether has fallen 48%."
+        "title": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
+        "link": "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html",
+        "pubDate": "Thu, 24 Dec 2026 13:15:01 GMT",
+        "summary": "Characters in popular Christmas movies endure several accidents and near misses — a seasonal reminder of the importance of disability coverage."
       },
       {
         "title": "Copper faces a $332 billion mining investment gap even as prices slide",
@@ -113,16 +119,10 @@
         "summary": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050."
       },
       {
-        "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
-        "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
-        "pubDate": "Wed, 23 Dec 2026 16:40:33 GMT",
-        "summary": "A UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Democrats take over Congress."
-      },
-      {
-        "title": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
-        "link": "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html",
-        "pubDate": "Thu, 24 Dec 2026 13:15:01 GMT",
-        "summary": "Characters in popular Christmas movies endure several accidents and near misses — a seasonal reminder of the importance of disability coverage."
+        "title": "Business is booming in the year-round Christmas town",
+        "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
+        "pubDate": "Thu, 24 Dec 2026 22:35:24 GMT",
+        "summary": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination."
       }
     ],
     "yahoo": []
