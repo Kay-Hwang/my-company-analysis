@@ -1,98 +1,116 @@
 {
-  "lastUpdated": "2026년 12월 28일 11:39 KST",
+  "lastUpdated": "2026년 12월 29일 13:33 KST",
   "news": {
     "investing": [
       {
-        "title": "로보티즈, 시총 3.9조→10.7조 시나리오 등장…휴머노이드 액추에이터 200만개 출하 시 기업가치 급증",
-        "link": "https://kr.investing.com/news/stock-market-news/article-2219268",
-        "pubDate": "2026-12-28 01:24:04",
-        "summary": "로보티즈, 시총 3.9조→10.7조 시나리오 등장…휴머노이드 액추에이터 200만개 출하 시 기업가치 급증"
+        "title": "왕이 중국 외교부장, 미국의 쿠바 공격 반대…국제법 위반 규탄",
+        "link": "https://kr.investing.com/news/stock-market-news/article-93CH-2220018",
+        "pubDate": "2026-12-29 04:20:55",
+        "summary": "왕이 중국 외교부장, 미국의 쿠바 공격 반대…국제법 위반 규탄"
       },
       {
-        "title": "Maybank 싱가포르 사이버 사고로 S$227,000 무단 이체",
-        "link": "https://kr.investing.com/news/stock-market-news/article-2219259",
-        "pubDate": "2026-12-28 01:18:15",
-        "summary": "Maybank 싱가포르 사이버 사고로 S$227,000 무단 이체"
+        "title": "영국 금융당국, AI 에이전트에 은행 비밀번호 공유하지 말라고 경고",
+        "link": "https://kr.investing.com/news/stock-market-news/article-93CH-2220017",
+        "pubDate": "2026-12-29 04:18:25",
+        "summary": "영국 금융당국, AI 에이전트에 은행 비밀번호 공유하지 말라고 경고"
       },
       {
-        "title": "일본 SMFG, 인도 Yes Bank 81억 달러 규모 인수 추진…닛케이",
-        "link": "https://kr.investing.com/news/stock-market-news/article-2219236",
-        "pubDate": "2026-12-28 00:18:16",
-        "summary": "일본 SMFG, 인도 Yes Bank 81억 달러 규모 인수 추진…닛케이"
+        "title": "호주, 미국의 쿠바 공습 반대…대화와 외교 촉구",
+        "link": "https://kr.investing.com/news/stock-market-news/article-93CH-2220016",
+        "pubDate": "2026-12-29 04:17:34",
+        "summary": "호주, 미국의 쿠바 공습 반대…대화와 외교 촉구"
       },
       {
-        "title": "트럼프, 중국 AI 칩 수출 규제 법안 서명 없이 발효…미국 주가지수 선물 하락",
-        "link": "https://kr.investing.com/news/stock-market-news/article-2219229",
-        "pubDate": "2026-12-27 23:42:02",
-        "summary": "트럼프, 중국 AI 칩 수출 규제 법안 서명 없이 발효…미국 주가지수 선물 하락"
+        "title": "중국이 장악한 LFP, 포스코퓨처엠·엘앤에프가 판 흔든다",
+        "link": "https://kr.investing.com/news/stock-market-news/article-2220011",
+        "pubDate": "2026-12-29 03:35:50",
+        "summary": "중국이 장악한 LFP, 포스코퓨처엠·엘앤에프가 판 흔든다"
       },
       {
-        "title": "美 데이터센터 전력 병목…SK·HD현대·현대건설·삼성물산, SMR 정조준",
-        "link": "https://kr.investing.com/news/stock-market-news/article-2219222",
-        "pubDate": "2026-12-27 22:52:35",
-        "summary": "美 데이터센터 전력 병목…SK·HD현대·현대건설·삼성물산, SMR 정조준"
+        "title": "[뉴 리더십] 한미약품 최인영, 세 번째 CEO 체제…이번엔 다를까",
+        "link": "https://kr.investing.com/news/stock-market-news/article-2220010",
+        "pubDate": "2026-12-29 03:35:33",
+        "summary": "[뉴 리더십] 한미약품 최인영, 세 번째 CEO 체제…이번엔 다를까"
       },
       {
-        "title": "[삼성 DS노조 해부] ⑩ 단독 독주 ’권력 사유화’…초기업노조 1년이 남긴 뼈아픈 자화상",
-        "link": "https://kr.investing.com/news/stock-market-news/article-2219223",
-        "pubDate": "2026-12-27 22:52:13",
-        "summary": "[삼성 DS노조 해부] ⑩ 단독 독주 ’권력 사유화’…초기업노조 1년이 남긴 뼈아픈 자화상"
+        "title": "아시아 증시 반등…미국의 쿠바 공습·대중 반도체 수출 규제 우려 완화",
+        "link": "https://kr.investing.com/news/stock-market-news/article-2220012",
+        "pubDate": "2026-12-29 03:33:39",
+        "summary": "아시아 증시 반등…미국의 쿠바 공습·대중 반도체 수출 규제 우려 완화"
       },
       {
-        "title": "Google, Gemini 암호 해독 방지책 도입…월가 AI 보안 우려 확산",
-        "link": "https://kr.investing.com/news/stock-market-news/article-2219219",
-        "pubDate": "2026-12-27 22:30:09",
-        "summary": "Google, Gemini 암호 해독 방지책 도입…월가 AI 보안 우려 확산"
+        "title": "중국 AI 앱 Tipsy, 기업가치 10억 달러 돌파…블룸버그",
+        "link": "https://kr.investing.com/news/stock-market-news/article-2220002",
+        "pubDate": "2026-12-29 03:24:30",
+        "summary": "중국 AI 앱 Tipsy, 기업가치 10억 달러 돌파…블룸버그"
       },
       {
-        "title": "공급망 ’고환율 착시’ 걷어내자…반도체만 웃고 자동차 수혜 3분의 1",
-        "link": "https://kr.investing.com/news/stock-market-news/article-2219218",
-        "pubDate": "2026-12-27 22:22:00",
-        "summary": "공급망 ’고환율 착시’ 걷어내자…반도체만 웃고 자동차 수혜 3분의 1"
+        "title": "최윤범 고려아연 회장, 이사회는 지켰지만…거버넌스 리스크 ’임계점’",
+        "link": "https://kr.investing.com/news/stock-market-news/article-2219998",
+        "pubDate": "2026-12-29 03:04:59",
+        "summary": "최윤범 고려아연 회장, 이사회는 지켰지만…거버넌스 리스크 ’임계점’"
       },
       {
-        "title": "[리더십] 동아쏘시오그룹 강정석, 제2의 박카스 신화 꿈꾼다",
-        "link": "https://kr.investing.com/news/stock-market-news/article-2219216",
-        "pubDate": "2026-12-27 22:21:55",
-        "summary": "[리더십] 동아쏘시오그룹 강정석, 제2의 박카스 신화 꿈꾼다"
+        "title": "삼성·SK, HBM 다음 승부처는 ’용량’…주문형 칩 수요 4년 새 35배",
+        "link": "https://kr.investing.com/news/stock-market-news/article-2220000",
+        "pubDate": "2026-12-29 03:04:58",
+        "summary": "삼성·SK, HBM 다음 승부처는 ’용량’…주문형 칩 수요 4년 새 35배"
       },
       {
-        "title": "[CES 2027] ’AI 환상’ 걷고 경제성 시험대…반도체·로봇·OLED 판도",
-        "link": "https://kr.investing.com/news/stock-market-news/article-2219217",
-        "pubDate": "2026-12-27 22:21:44",
-        "summary": "[CES 2027] ’AI 환상’ 걷고 경제성 시험대…반도체·로봇·OLED 판도"
+        "title": "미국 허가 없이 장비 못 들인다…삼성·SK ’中 공장’ 연말 시험대",
+        "link": "https://kr.investing.com/news/stock-market-news/article-2219999",
+        "pubDate": "2026-12-29 03:04:50",
+        "summary": "미국 허가 없이 장비 못 들인다…삼성·SK ’中 공장’ 연말 시험대"
       }
     ],
     "cnbc": [
       {
+        "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+        "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+        "pubDate": "Tue, 29 Dec 2026 02:47:37 GMT",
+        "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table."
+      },
+      {
+        "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+        "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+        "pubDate": "Tue, 29 Dec 2026 03:59:33 GMT",
+        "summary": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands."
+      },
+      {
+        "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to the test",
+        "link": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+        "pubDate": "Tue, 29 Dec 2026 03:55:19 GMT",
+        "summary": "The export-controls legislation comes after a six-month extension of the trade truce between Washington and Beijing."
+      },
+      {
+        "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+        "link": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+        "pubDate": "Tue, 29 Dec 2026 03:44:43 GMT",
+        "summary": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027."
+      },
+      {
+        "title": "The housing market is still struggling, but prices keep rising. Here's why",
+        "link": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
+        "pubDate": "Mon, 28 Dec 2026 19:56:55 GMT",
+        "summary": "Home sales are dropping, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices."
+      },
+      {
         "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
         "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-        "pubDate": "Mon, 28 Dec 2026 02:29:02 GMT",
+        "pubDate": "Mon, 28 Dec 2026 14:33:25 GMT",
         "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump"
       },
       {
-        "title": "Trump says he will let export-control bill become law without his signature",
-        "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-        "pubDate": "Sun, 27 Dec 2026 22:58:31 GMT",
-        "summary": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law."
+        "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+        "link": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+        "pubDate": "Mon, 28 Dec 2026 22:02:35 GMT",
+        "summary": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead."
       },
       {
-        "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
-        "link": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html",
-        "pubDate": "Sun, 27 Dec 2026 22:45:36 GMT",
-        "summary": "Democrats, who will assume power in the House and Senate next week, would forcefully push back on any new military conflicts."
-      },
-      {
-        "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
-        "link": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
-        "pubDate": "Sun, 27 Dec 2026 13:42:06 GMT",
-        "summary": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors."
-      },
-      {
-        "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
-        "link": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html",
-        "pubDate": "Mon, 28 Dec 2026 01:54:58 GMT",
-        "summary": "From a bruising year for farmers to a banner one for K-pop superstar Lisa, we look back at who had it best and worst in Asia in 2026."
+        "title": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
+        "link": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
+        "pubDate": "Mon, 28 Dec 2026 06:00:01 GMT",
+        "summary": "The world’s wealthiest investors are turning selective on AI bets for 2027, while private credit is dividing opinion."
       },
       {
         "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
@@ -101,28 +119,10 @@
         "summary": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts."
       },
       {
-        "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-        "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
-        "pubDate": "Sat, 26 Dec 2026 21:04:40 GMT",
-        "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options."
-      },
-      {
-        "title": "Buffett's children remain in control at Berkshire... for now",
-        "link": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
-        "pubDate": "Sat, 26 Dec 2026 13:52:10 GMT",
-        "summary": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power."
-      },
-      {
-        "title": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
-        "link": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
-        "pubDate": "Tue, 22 Dec 2026 23:45:21 GMT",
-        "summary": "Switzerland’s stability, low borrowing costs and the appeal of the Swiss franc are drawing wealthy Asian buyers to Andermatt."
-      },
-      {
-        "title": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
-        "link": "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html",
-        "pubDate": "Thu, 24 Dec 2026 13:15:01 GMT",
-        "summary": "Characters in popular Christmas movies endure several accidents and near misses — a seasonal reminder of the importance of disability coverage."
+        "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
+        "link": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
+        "pubDate": "Mon, 28 Dec 2026 19:49:20 GMT",
+        "summary": "U.S. strikes on Cuba disrupted flights on Monday. Travel insurance might not help recoup costs for impacted travelers."
       }
     ],
     "yahoo": []
